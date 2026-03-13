@@ -1,0 +1,4 @@
+Notes:
+learn git basics
+practice commands
+use reflog
