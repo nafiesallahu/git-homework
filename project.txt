@@ -3,3 +3,4 @@ learn git basics
 practice commands
 use reflog
 practice every day
+mistake
